@@ -1,11 +1,11 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Cá nhân — Nguyễn Quang Vũ (2A202603407)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): 2A202603407
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Nguyễn Quang Vũ | 202603407 | P1–P5 | Thực hiện cá nhân toàn bộ CP0–CP6 (MSHV gốc: 2A202603407) |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
